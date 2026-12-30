@@ -7,6 +7,7 @@ Practicing LeetCode DSA for improvement
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0198-house-robber](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0198-house-robber) |
 | [0496-next-greater-element-i](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0682-baseball-game) |
@@ -109,4 +110,12 @@ Practicing LeetCode DSA for improvement
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
+## Binary Search
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0004-median-of-two-sorted-arrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
