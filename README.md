@@ -14,6 +14,7 @@ Practicing LeetCode DSA for improvement
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0496-next-greater-element-i](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 ## Stack
 |  |
@@ -35,6 +36,7 @@ Practicing LeetCode DSA for improvement
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0344-reverse-string) |
 ## Bracket Sequences
@@ -103,4 +105,8 @@ Practicing LeetCode DSA for improvement
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0002-add-two-numbers) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
