@@ -8,6 +8,7 @@ Practicing LeetCode DSA for improvement
 | ------- |
 | [0001-two-sum](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0011-container-with-most-water) |
 | [0198-house-robber](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0198-house-robber) |
 | [0496-next-greater-element-i](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0682-baseball-game) |
@@ -77,6 +78,7 @@ Practicing LeetCode DSA for improvement
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0011-container-with-most-water) |
 | [0344-reverse-string](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0344-reverse-string) |
 ## Dynamic Programming
 |  |
@@ -131,4 +133,8 @@ Practicing LeetCode DSA for improvement
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
