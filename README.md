@@ -17,6 +17,7 @@ Practicing LeetCode DSA for improvement
 | ------- |
 | [0001-two-sum](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0012-integer-to-roman) |
 | [0496-next-greater-element-i](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 ## Stack
 |  |
@@ -42,6 +43,7 @@ Practicing LeetCode DSA for improvement
 | [0005-longest-palindromic-substring](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0006-zigzag-conversion) |
 | [0010-regular-expression-matching](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0010-regular-expression-matching) |
+| [0012-integer-to-roman](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0344-reverse-string) |
 ## Bracket Sequences
@@ -58,6 +60,7 @@ Practicing LeetCode DSA for improvement
 | [0002-add-two-numbers](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0012-integer-to-roman) |
 | [0070-climbing-stairs](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0326-power-of-three) |
