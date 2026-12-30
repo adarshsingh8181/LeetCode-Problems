@@ -48,6 +48,7 @@ Practicing LeetCode DSA for improvement
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0002-add-two-numbers) |
 | [0070-climbing-stairs](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0326-power-of-three) |
@@ -59,6 +60,7 @@ Practicing LeetCode DSA for improvement
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0002-add-two-numbers) |
 | [0231-power-of-two](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0509-fibonacci-number) |
@@ -97,4 +99,8 @@ Practicing LeetCode DSA for improvement
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0104-maximum-depth-of-binary-tree) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
