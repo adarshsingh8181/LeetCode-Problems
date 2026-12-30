@@ -38,6 +38,7 @@ Practicing LeetCode DSA for improvement
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0344-reverse-string) |
 ## Bracket Sequences
@@ -70,10 +71,12 @@ Practicing LeetCode DSA for improvement
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0344-reverse-string](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0344-reverse-string) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0509-fibonacci-number) |
@@ -118,4 +121,8 @@ Practicing LeetCode DSA for improvement
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0004-median-of-two-sorted-arrays) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
