@@ -6,12 +6,14 @@ Practicing LeetCode DSA for improvement
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0001-two-sum) |
 | [0198-house-robber](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0198-house-robber) |
 | [0496-next-greater-element-i](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0682-baseball-game) |
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0001-two-sum) |
 | [0496-next-greater-element-i](https://github.com/adarshsingh8181/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 ## Stack
 |  |
